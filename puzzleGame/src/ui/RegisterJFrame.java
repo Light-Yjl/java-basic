@@ -30,19 +30,19 @@ public class RegisterJFrame extends LoginJFrame {
     @Override
     public void initBackGround(){
         //添加背景图片
-        JLabel bg = new JLabel(new ImageIcon("puzzleGame/image/login/background.png"));
+        JLabel bg = new JLabel(Images.icon("puzzleGame/image/login/background.png"));
         bg.setBounds(0,0,488,430);
 
-        JLabel user = new JLabel(new ImageIcon("puzzleGame/image/login/username.png"));
+        JLabel user = new JLabel(Images.icon("puzzleGame/image/login/username.png"));
         user.setBounds(90,140,47,17);
 
-        JLabel password = new JLabel(new ImageIcon("puzzleGame/image/login/password.png"));
+        JLabel password = new JLabel(Images.icon("puzzleGame/image/login/password.png"));
         password.setBounds(90,195,47,17);
 
-        JLabel password2 = new JLabel(new ImageIcon("puzzleGame/image/login/new_password.png"));
+        JLabel password2 = new JLabel(Images.icon("puzzleGame/image/login/new_password.png"));
         password2.setBounds(90,250,47,17);
 
-        JLabel captcha = new JLabel(new ImageIcon("puzzleGame/image/login/captcha.png"));
+        JLabel captcha = new JLabel(Images.icon("puzzleGame/image/login/captcha.png"));
         captcha.setBounds(90,310,47,17);
 
         //添加图片
@@ -90,7 +90,7 @@ public class RegisterJFrame extends LoginJFrame {
     public void mouseEntered(MouseEvent e) {
         Object o = e.getSource();
         if (o == register) {
-            register.setIcon(new ImageIcon("puzzleGame/image/login/register_pressed.png"));
+            register.setIcon(Images.icon("puzzleGame/image/login/register_pressed.png"));
         }
     }
 
@@ -98,7 +98,7 @@ public class RegisterJFrame extends LoginJFrame {
     public void mouseExited(MouseEvent e) {
         Object o = e.getSource();
         if (o == register) {
-            register.setIcon(new ImageIcon("puzzleGame/image/login/register.png"));
+            register.setIcon(Images.icon("puzzleGame/image/login/register.png"));
         }
     }
 

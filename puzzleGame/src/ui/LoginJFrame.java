@@ -16,8 +16,8 @@ public class LoginJFrame extends JFrame implements MouseListener, ActionListener
     }
 
 
-    JLabel login = new JLabel(new ImageIcon("puzzleGame/image/login/login.png"));
-    JLabel register = new JLabel(new ImageIcon("puzzleGame/image/login/register.png"));
+    JLabel login = new JLabel(Images.icon("puzzleGame/image/login/login.png"));
+    JLabel register = new JLabel(Images.icon("puzzleGame/image/login/register.png"));
     JButton capt = new JButton(setCapt());
 
     JTextField userName = new JTextField();
@@ -51,16 +51,16 @@ public class LoginJFrame extends JFrame implements MouseListener, ActionListener
     /**初始化背景*/
     public void initBackGround(){
         //添加背景图片
-        JLabel bg = new JLabel(new ImageIcon("puzzleGame/image/login/background.png"));
+        JLabel bg = new JLabel(Images.icon("puzzleGame/image/login/background.png"));
         bg.setBounds(0,0,488,430);
 
-        JLabel user = new JLabel(new ImageIcon("puzzleGame/image/login/username.png"));
+        JLabel user = new JLabel(Images.icon("puzzleGame/image/login/username.png"));
         user.setBounds(90,150,47,17);
 
-        JLabel password = new JLabel(new ImageIcon("puzzleGame/image/login/password.png"));
+        JLabel password = new JLabel(Images.icon("puzzleGame/image/login/password.png"));
         password.setBounds(90,210,47,17);
 
-        JLabel captcha = new JLabel(new ImageIcon("puzzleGame/image/login/captcha.png"));
+        JLabel captcha = new JLabel(Images.icon("puzzleGame/image/login/captcha.png"));
         captcha.setBounds(90,270,47,17);
 
         //添加图片
@@ -144,10 +144,10 @@ public class LoginJFrame extends JFrame implements MouseListener, ActionListener
     public void mouseEntered(MouseEvent e) {
         Object o = e.getSource();
         if (o == login) {
-            login.setIcon(new ImageIcon("puzzleGame/image/login/login_pressed.png"));
+            login.setIcon(Images.icon("puzzleGame/image/login/login_pressed.png"));
         }
         if (o == register) {
-            register.setIcon(new ImageIcon("puzzleGame/image/login/register_pressed.png"));
+            register.setIcon(Images.icon("puzzleGame/image/login/register_pressed.png"));
         }
     }
 
@@ -155,10 +155,10 @@ public class LoginJFrame extends JFrame implements MouseListener, ActionListener
     public void mouseExited(MouseEvent e) {
         Object o = e.getSource();
         if (o == login) {
-            login.setIcon(new ImageIcon("puzzleGame/image/login/login.png"));
+            login.setIcon(Images.icon("puzzleGame/image/login/login.png"));
         }
         if (o == register) {
-            register.setIcon(new ImageIcon("puzzleGame/image/login/register.png"));
+            register.setIcon(Images.icon("puzzleGame/image/login/register.png"));
         }
     }
 
